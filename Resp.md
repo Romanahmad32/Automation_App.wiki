@@ -27,7 +27,7 @@ Fertig — ich habe alle 22 offenen Issues, die geschlossenen Issues/PRs und den
 3. **Snackbar-Konzept** (verdeckt Buttons, verschwindet hinter Dialogen). Ein Issue „Rückmeldungen ohne Blockieren": kurze Bestätigungen als nicht-blockierende Einblendung, die nie über Bedienelementen liegt, und keine Snackbar, solange ein Dialog offen ist (Meldung dann in den Dialog selbst). Das ist ein Querschnittsthema — als ein Issue mit Bestandsaufnahme der Aufrufstellen sinnvoller als viele Einzelfixes.
 4. **Schriftgröße anheben.** Eigenes Issue, bewusst getrennt von #28 (dessen Abgrenzung verlangt das sogar): zentrale `TextTheme`-Anhebung statt Einzelstellen, mit der Auflage, die Widget-Tests auf Render-Overflows laufen zu lassen.
 5. **Platzhalter „Kennzeichen" → „Gegnerkennzeichen".** Fehlt. Passt thematisch als Ergänzung zu #17 (dort geht es genau um die Verwechslung Mandanten- vs. Gegnerkennzeichen) oder als kleines eigenes Issue. Wichtig hinein: Bestandsvorlagen enthalten `{{Kennzeichen}}` — die Ersetzung muss **beide Namen** weiter bedienen, sonst bricht jede existierende Word-Datei.
-6. **App-Name „Automation Crashlaw".** Nur ein Issue anlegen, wenn du es wirklich willst — es berührt Fenstertitel, Installer, Doku. Klein, aber verstreut.
+
 
 ## Kleinere Korrekturen an bestehenden Issues
 
@@ -45,4 +45,4 @@ Es gibt drei explizite Abhängigkeiten, die die Reihenfolge vorgeben: **#35 vor 
 4. **Infrastruktur:** #33 → #39, #40
 5. **Parken/Schließen:** #47, #48 (zu), #53 (niedrig)
 
-Wenn du willst, setze ich das direkt um: #51 in #46 einarbeiten und schließen, #47/#48 mit Begründung schließen, Labels an #50, und die vier bis fünf neuen Issues im Stil der bestehenden anlegen. Dafür bräuchte ich Schreibzugriff aufs Repo — `gh` ist auf diesem Rechner nicht installiert (`gh auth login` nach der Installation genügt, oder du gibst mir ein Token).
+Wenn du willst, setze ich das direkt um: #51 in #46 einarbeiten und schließen, #47/#48 mit Begründung schließen, Labels an #50, und die vier bis fünf neuen Issues im Stil der bestehenden anlegen.
